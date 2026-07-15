@@ -18,7 +18,7 @@ link_file() {
         yellow "WARN: $dst exists and will be overwritten"
         read -rp "  Continue? (y/N): " confirm
         [ "$confirm" = "y" ] || { yellow "Skipped: $dst"; return; }
-        rm -f "$dst"
+        rm -rf "$dst"
     fi
 
     ln -s "$src" "$dst"

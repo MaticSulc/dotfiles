@@ -20,3 +20,10 @@ sudo
 jq
 ttf-anonymous-pro
 subversion
+eza
+bat
+ripgrep
+fzf
+zoxide
+duf
+fd

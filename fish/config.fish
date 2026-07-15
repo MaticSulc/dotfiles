@@ -2,6 +2,10 @@ if status is-interactive
 
     fish_add_path ~/.local/bin
     oh-my-posh init fish --config ~/.local/share/oh-my-posh/themes/tokyonight_storm.omp.json | source
+    zoxide init fish | source
+    fzf --fish | source
+
+    source ~/.config/fish/abbreviations.fish
 
     # ASDF configuration code
     if test -z $ASDF_DATA_DIR
