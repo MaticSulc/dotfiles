@@ -1,0 +1,70 @@
+{
+  // Formatters
+  "[php]": { "editor.defaultFormatter": "bmewburn.vscode-intelephense-client" },
+  "[fenom]": { "editor.defaultFormatter": "vscode.html-language-features" },
+  "[xml]": { "editor.defaultFormatter": "PrateekMahendrakar.prettyxml" },
+  "[github-actions-workflow]": { "editor.defaultFormatter": "redhat.vscode-yaml" },
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "prettier.printWidth": 500,
+
+  // MODX / Fenom / PHP
+  "files.associations": { "*.tpl": "fenom" },
+  "emmet.includeLanguages": { "modx": "html", "fenom": "html" },
+  "intelephense.format.braces": "k&r",
+  "php.suggest.basic": false, //interfers with intellephense
+  "xml.server.vmargs": "-Xmx128M", //optimization
+
+  // Editor behaviour
+  "editor.renameOnType": true,
+  "editor.insertSpaces": false,
+  "editor.fontLigatures": false,
+  "editor.inlineSuggest.enabled": true, //for Copilot
+  "editor.minimap.enabled": false,
+  "editor.smoothScrolling": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorBlinking": "phase",
+  "diffEditor.ignoreTrimWhitespace": false,
+
+  // Git
+  "git.autofetch": true,
+  "git.enableSmartCommit": true,
+
+  // Explorer & Jupyter
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "workbench.startupEditor": "none",
+  "workbench.editor.labelFormat": "short",
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook",
+    "*.sqlite": "sqlite3-editor.optional"
+  },
+  "notebook.cellToolbarLocation": {
+    "default": "right",
+    "jupyter-notebook": "left"
+  },
+
+  // Visuals
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "workbench.iconTheme": "vscode-icons",
+  "vsicons.presets.hideExplorerArrows": true,
+  //"editor.fontFamily": "'Anonymous Pro', 'Comic Mono'",
+  "window.titleBarStyle": "custom",
+  "terminal.integrated.fontFamily": "JetBrainsMonoNL Nerd Font Mono",
+
+  // Terminal
+  "terminal.integrated.profiles.linux": {
+    "fish": { "path": "fish", "icon": "terminal-fish" },
+    "bash": { "path": "bash", "icon": "terminal-bash" }
+  },
+  "terminal.integrated.defaultProfile.linux": "fish",
+
+  // DISABLE ON WORK MACHINE
+  "chat.disableAIFeatures": true
+}

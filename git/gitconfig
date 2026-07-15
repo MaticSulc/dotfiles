@@ -1,0 +1,17 @@
+[core]
+    editor = code --wait
+
+[init]
+    defaultBranch = master
+
+[pull]
+    rebase = false
+
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    lg = log --oneline --graph --decorate --all
+
+[include]
+    path = ~/.gitconfig.local
