@@ -1,8 +1,8 @@
 if status is-interactive
- 
+
     fish_add_path ~/.local/bin
-    oh-my-posh init fish --config 'tokyonight_storm'  | source
-    
+    oh-my-posh init fish --config ~/.local/share/oh-my-posh/themes/tokyonight_storm.omp.json | source
+
     # ASDF configuration code
     if test -z $ASDF_DATA_DIR
         set _asdf_shims "$HOME/.asdf/shims"

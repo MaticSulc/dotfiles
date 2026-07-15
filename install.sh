@@ -10,7 +10,7 @@ for step_file in "$DOTFILES_DIR"/steps/*.sh; do
     source "$step_file"
 done
 
-STEPS=(paru packages fonts services oh_my_posh fish konsole git vscode)
+STEPS=(paru packages fonts services oh_my_posh fish konsole git vscode asdf)
 
 run_step() {
     local name="$1"
