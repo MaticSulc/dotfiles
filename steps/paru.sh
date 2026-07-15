@@ -6,6 +6,11 @@ step_paru() {
         return
     fi
 
+    yellow "Installing build dependencies..."
+    sudo pacman -S --needed --noconfirm base-devel git || {
+        red "ERROR"; yellow "Could not install base-devel/git"; return 1
+    }
+
     yellow "Paru not found, building from AUR..."
 
     local build_dir

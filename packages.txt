@@ -1,11 +1,8 @@
-base
-base-devel
 discord
 dolphin
 fastfetch
 fish
 gd
-git
 htop
 imagemagick
 konsole
