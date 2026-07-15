@@ -54,7 +54,7 @@
   "workbench.colorTheme": "Catppuccin Mocha",
   "workbench.iconTheme": "vscode-icons",
   "vsicons.presets.hideExplorerArrows": true,
-  //"editor.fontFamily": "'Anonymous Pro', 'Comic Mono'",
+  "editor.fontFamily": "'Anonymous Pro', 'Comic Mono'",
   "window.titleBarStyle": "custom",
   "terminal.integrated.fontFamily": "JetBrainsMonoNL Nerd Font Mono",
 
@@ -63,8 +63,5 @@
     "fish": { "path": "fish", "icon": "terminal-fish" },
     "bash": { "path": "bash", "icon": "terminal-bash" }
   },
-  "terminal.integrated.defaultProfile.linux": "fish",
-
-  // DISABLE ON WORK MACHINE
-  "chat.disableAIFeatures": true
+  "terminal.integrated.defaultProfile.linux": "fish"
 }
