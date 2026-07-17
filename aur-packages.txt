@@ -7,3 +7,4 @@ onlyoffice-bin
 telegram-desktop-bin
 visual-studio-code-bin
 ttf-comic-mono-git
+lsyncd

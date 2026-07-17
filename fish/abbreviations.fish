@@ -7,3 +7,5 @@ abbr -a cat bat
 abbr -a grep rg
 abbr -a find fd
 abbr -a df duf
+
+abbr -a syncfiles 'bash ~/Scripts/run.sh'

@@ -27,3 +27,6 @@ fzf
 zoxide
 duf
 fd
+xournalpp
+okular
+sass
